@@ -286,6 +286,15 @@ h3 {
   background: var(--surface);
 }
 
+/* An abstract box may hold several paragraphs, e.g. a funding note
+   (<div class="abstract-body"><p>…</p><p class="abstract-note">…</p></div>) */
+.abstract-body p { margin: 0; }
+.abstract-body .abstract-note {
+  margin-top: 0.6rem;
+  font-style: italic;
+  color: var(--muted);
+}
+
 .bibtex { position: relative; margin-top: 0.5rem; }
 .bibtex pre {
   margin: 0;
